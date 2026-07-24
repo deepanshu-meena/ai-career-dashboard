@@ -58,8 +58,4 @@ ai-career-dashboard/
     └── career_insights.py       # Insight generation + NL query engine
 ```
 
-## Possible extensions
-
-- Add a "skill gap checker" — user selects a target role, checks off skills they already have, and sees what's missing
-- Refresh the dataset periodically and track how salary bands / growth outlook shift over time
-- Add a resume-to-role matcher using the Resume Parser project
+## Made BY Deepanshu Meena🫠🤑
